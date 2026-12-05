@@ -248,6 +248,48 @@
       "spotify": "",
       "mixcloud": "",
       "discogs": ""
+    },
+    {
+      "id": "the-drive-on-shade-45",
+      "title": "The Drive on Shade 45",
+      "artists": "DJ Butter",
+      "year": "Year TBA",
+      "date": "",
+      "cover": "images/covers/the-drive-on-shade-45.jpg",
+      "coverAlt": "The Drive on Shade 45 cover: a painting of DJ Butter at his turntables and MPC, the DJ BUTTER logo on the wall and The Drive on Shade 45 on the screen",
+      "description": "Butter's mix for The Drive on Shade 45, Eminem's uncensored hip-hop channel on SiriusXM.",
+      "featuring": "",
+      "credits": [],
+      "tracklist": [],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": "",
+      "label": ""
+    },
+    {
+      "id": "g-unity",
+      "title": "G-Unity",
+      "artists": "DJ Butter & 50 Cent",
+      "year": "Year TBA",
+      "date": "",
+      "cover": "images/covers/g-unity.jpg",
+      "coverAlt": "G-Unity cover: 50 Cent in a white hat over a map of metro Detroit, framed in black and white stars",
+      "description": "Butter's 50 Cent tape, with the cover laid over a map of metro Detroit.",
+      "featuring": "50 Cent",
+      "credits": [
+        "Cover by 21K Designs"
+      ],
+      "tracklist": [],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": "",
+      "label": ""
     }
   ],
   "vault": [

@@ -116,8 +116,9 @@ section.block{padding-block:80px}
 .shelf-head.small h3{font-size:22px;color:var(--ash)}
 .shelf{--cols:5;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:36px 22px;margin-bottom:64px}
 .shelf[data-cols="4"]{--cols:4}
+.shelf[data-cols="3"]{--cols:3}
 @media (max-width:1000px){.shelf,.shelf[data-cols="4"]{--cols:3}}
-@media (max-width:640px){.shelf,.shelf[data-cols="4"]{--cols:2;gap:28px 14px}}
+@media (max-width:640px){.shelf,.shelf[data-cols="4"],.shelf[data-cols="3"]{--cols:2;gap:28px 14px}}
 
 .rel{display:flex;flex-direction:column;gap:10px;min-width:0}
 .rel-cover{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;color:inherit;font:inherit;text-align:inherit}
