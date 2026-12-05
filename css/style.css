@@ -80,12 +80,14 @@ p{margin:0}
 .btn.solid:hover{background:var(--bone);border-color:var(--bone)}
 .btn.ghost{color:var(--gold)}
 .btn.ghost:hover{background:var(--gold);color:var(--night)}
-.poster{position:relative;justify-self:center;width:min(100%,440px);margin:0}
-.poster img{display:block;width:100%;height:auto;aspect-ratio:1/1;border:3px solid var(--gold);box-shadow:0 30px 60px rgba(0,0,0,.7),0 0 40px rgba(242,194,48,.18);transform:rotate(2deg)}
-.poster figcaption{margin-top:16px;text-align:center;color:var(--ash)}
-.sticker{position:absolute;left:-18px;top:44%;background:#fff;color:#000;border:3px solid #000;outline:2px solid #fff;padding:6px 10px;text-align:center;transform:rotate(-6deg);font:400 11px/1.1 var(--f-mark);letter-spacing:.06em}
-.sticker b{display:block;font-size:20px;letter-spacing:.02em}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 100px}.poster{width:min(100%,360px)}.sticker{left:-6px}}
+/* portrait: the photo carries its own gold frame and skyline, so its edges fade into the hero sky */
+.portrait{justify-self:center;width:min(100%,460px);margin:0}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent),linear-gradient(to bottom,transparent,#000 5%,#000 92%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent),linear-gradient(to bottom,transparent,#000 5%,#000 92%,transparent);
+  mask-composite:intersect}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 100px}.portrait{width:min(100%,380px)}}
 
 /* ---------- fact strip ---------- */
 .facts{background:var(--gold);color:var(--night)}
