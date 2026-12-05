@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page Not Found | DJ Butter</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0A08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400&family=Creepster&family=Oswald:wght@600&display=swap">
+<style>
+/* Self-contained so it works at any broken address, however deep. */
+:root{--night:#0B0A08;--gold:#F2C230;--blood:#D21F1B;--bone:#EEE5CF;--ash:#9C958A;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse 70% 60% at 50% 30%,#2a2433 0,transparent 70%),var(--night);color:var(--bone);font:400 17px/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;text-align:center;
+  padding:40px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+.disc{width:min(240px,60vw);aspect-ratio:1;margin:0 auto 28px;border-radius:50%;position:relative;
+  background:radial-gradient(circle,var(--blood) 0 18%,#000 18% 20%,transparent 20%),repeating-radial-gradient(circle,#191714 0 2px,#262420 2px 4px);
+  box-shadow:0 20px 50px rgba(0,0,0,.7)}
+.disc::after{content:"";position:absolute;left:8%;top:46%;width:84%;height:6px;background:var(--gold);transform:rotate(-24deg);box-shadow:0 0 14px var(--gold)}
+.mark{display:inline-block;font:400 15px/1 "Archivo Black","Arial Black",Impact,sans-serif;color:var(--gold);border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:3px;padding:6px 8px 5px;margin-bottom:22px}
+h1{font:400 clamp(44px,9vw,84px)/1 "Creepster",Impact,fantasy;color:var(--blood);margin:0 0 12px;letter-spacing:.02em}
+p{color:var(--ash);max-width:38ch;margin:0 auto}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+a.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;font:600 16px "Oswald","Arial Narrow",sans-serif;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:2px solid var(--gold)}
+.solid{background:var(--gold);color:var(--night)}
+.ghost{color:var(--gold)}
+a.btn:focus-visible{outline:3px solid var(--bone);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <div class="disc" role="img" aria-label="A scratched record"></div>
+  <span class="mark">DJ BUTTER</span>
+  <h1>This record skipped</h1>
+  <p>The page you were looking for got scratched off the tracklist. The rest of the crates are still here.</p>
+  <div class="btns">
+    <a class="btn solid" id="home" href="/">Back to the music</a>
+    <a class="btn ghost" id="crates" href="/#crates">Dig the crates</a>
+  </div>
+</main>
+<script>
+  // On github.io the site lives under /<repo>/; on his own domain it lives at /.
+  (function(){
+    var base = "/";
+    if (/\.github\.io$/.test(location.hostname)) {
+      var seg = location.pathname.split("/")[1];
+      if (seg) base = "/" + seg + "/";
+    }
+    document.getElementById("home").href = base;
+    document.getElementById("crates").href = base + "#crates";
+  })();
+</script>
+</body>
+</html>

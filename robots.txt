@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://louisliberty.github.io/DJ-Butter-Web/sitemap.xml
