@@ -1,0 +1,274 @@
+{
+  "_howto": "Each release builds one card in The Crates. To add a player later, paste a link: 'bandcamp' (album page URL) plus 'bandcampAlbumId' (the number after album= in Bandcamp's embed code), 'spotify' (album URL), or 'mixcloud' (mix URL). Leave a field as \"\" if it doesn't exist yet. 'cover' is a path in images/covers/, or \"\" for a drawn placeholder.",
+
+  "albums": [
+    {
+      "id": "a-piece-of-the-action",
+      "title": "A Piece of the Action",
+      "artists": "DJ Dez & DJ Butter",
+      "year": "2014",
+      "date": "April 2014",
+      "label": "Crazy Noise Productions",
+      "cover": "images/covers/a-piece-of-the-action.jpg",
+      "coverAlt": "A Piece of the Action cover: DJ Dez and DJ Butter over the Detroit skyline",
+      "description": "Slum Village's DJ Dez empties a basement full of beats, and the two pair Detroit MCs with Kool G Rap, Kokane and Kurupt across 40 guests.",
+      "featuring": "Elzhi, Guilty Simpson, Boldy James, Phat Kat, Wesley Valentine, Pacewon, Kool G Rap, Kokane, Kurupt",
+      "tracklist": [],
+      "credits": [
+        "Released April 2014 on Crazy Noise Productions",
+        "Recorded at The Disc Ltd. Recording Studios",
+        "Vinyl pressing: Crazy Noise CNP001"
+      ],
+      "press": [
+        { "label": "Metro Times", "url": "https://www.metrotimes.com/music-2/dj-dez-and-dj-butter-collab-for-groundbreaking-album-2267684/" }
+      ],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "https://open.spotify.com/album/2OuYDr0U7EdF5lxrvkquV2",
+      "mixcloud": "",
+      "discogs": ""
+    },
+    {
+      "id": "the-art-of-rock-climbing",
+      "title": "DJ Butter Presents: The Art of Rock Climbing",
+      "artists": "Boldy James & DJ Butter",
+      "year": "2017",
+      "date": "January 27, 2017",
+      "label": "Mass Appeal",
+      "cover": "",
+      "placeholder": "gold",
+      "placeholderSmall": "presents",
+      "placeholderTitle": "The Art of Rock Climbing",
+      "placeholderTag": "Boldy James · Mass Appeal",
+      "coverAlt": "The Art of Rock Climbing cover",
+      "description": "Seven tracks made on the spot over three years, with Boldy and Butter scaling a Mount Rushmore of Detroit legends on the cover.",
+      "featuring": "Kool G Rap, Kokane, Peechie Green, Eddie Stubbles, Redi Rock, Tommy Gunz, Russell P. Conway",
+      "tracklist": [
+        "Live From the Block (Intro)",
+        "Liquid to a Solid",
+        "Married to the Streets (feat. Peechie Green & Kool G Rap)",
+        "Heavy in the Game",
+        "Skantless (feat. Eddie Stubbles, Redi Rock & Tommy Gunz)",
+        "Dirt Nap (feat. Russell P. Conway)",
+        "To Live and Die in Detroit (feat. Kokane)"
+      ],
+      "credits": [
+        "Released January 27, 2017 on Mass Appeal",
+        "Hosted by DJ Butter",
+        "Produced by Crazy Noise Productions"
+      ],
+      "press": [
+        { "label": "XXL premiere", "url": "https://www.xxlmag.com/boldy-james-the-art-of-rock-climbing-ep/" },
+        { "label": "Metro Times review", "url": "https://www.metrotimes.com/music-2/record-review-boldy-james-the-art-of-rock-climbing-2483963/" }
+      ],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": ""
+    },
+    {
+      "id": "eat-or-get-ate",
+      "title": "Eat Or Get Ate",
+      "artists": "DJ Butter",
+      "year": "2019",
+      "date": "February 5, 2019",
+      "label": "Crazy Noise Productions",
+      "cover": "images/covers/eat-or-get-ate.jpg",
+      "coverAlt": "Eat Or Get Ate cover: DJ Butter's wide-eyed grin peering through a broken door",
+      "description": "Fourteen tracks of Detroit heavyweights over Crazy Noise beats, with Kool Keith and Kokane riding in from out of town.",
+      "featuring": "Guilty Simpson, Boldy James, Trick Trick, Ty Farris, Kid Vishis, Big Herk, Wesley Valentine, Nolan The Ninja, Part Time Cooks, Kool Keith, Kokane",
+      "tracklist": [
+        "Everybody's A Plate (feat. Supa Emcee, Lil Sup, Guilty Simpson & Kid Vishis)",
+        "Bout Dat Action (feat. Big Herk & Shorty Thorobred)",
+        "Beast From The East (feat. Ty Farris)",
+        "Don't I Look Like $ (feat. Boldy James, Mox & H.N.I.C. Pesh)",
+        "Wesley's Back (feat. Wesley Valentine)",
+        "Max Julian (feat. Vito Vely & Seven The General)",
+        "I Never (feat. Eddie Stubbles & Kokane)",
+        "Cold World (feat. The Bully Boys & Trick Trick)",
+        "1, 2, 3 to the 313 (feat. Nolan The Ninja & Trey Boogie)",
+        "Motor City Nino (feat. Trey Boogie)",
+        "Dream Cruise (feat. Lisa Lovecake)",
+        "I Getz Buzy On Em' (feat. Kool Keith)",
+        "Make It Bump (feat. Part Time Cooks)",
+        "U Bubble, We Bubble (feat. Clean)"
+      ],
+      "credits": [
+        "Released February 5, 2019 on Crazy Noise Productions"
+      ],
+      "press": [],
+      "bandcamp": "https://djbutter313.bandcamp.com/album/dj-butter-eat-or-a-get-ate",
+      "bandcampAlbumId": "136097383",
+      "spotify": "https://open.spotify.com/album/3NqsOgym6ucyy3cs44PSz5",
+      "mixcloud": "",
+      "discogs": ""
+    },
+    {
+      "id": "good-dope-sells-itself",
+      "title": "Good Dope Sells Itself",
+      "artists": "DJ Butter & DJ King David feat. Pacewon",
+      "year": "2022",
+      "date": "2022",
+      "label": "Crazy Noise Productions",
+      "cover": "",
+      "placeholder": "blood",
+      "placeholderTitle": "Good Dope Sells Itself",
+      "placeholderTag": "w/ DJ King David · Pacewon",
+      "coverAlt": "Good Dope Sells Itself cover",
+      "description": "Detroit meets Jersey: Butter and DJ King David build 32 minutes around Pacewon of the Outsidaz.",
+      "featuring": "Pacewon, Young Zee, Bizarre, B-Boy R.E.G., 4-Ize, Clean, Davey Diggla",
+      "tracklist": [],
+      "credits": [
+        "Released 2022 on Crazy Noise Productions"
+      ],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "https://open.spotify.com/album/0qWyEGo8VFvK1BfN4mRBmW",
+      "mixcloud": "",
+      "discogs": ""
+    },
+    {
+      "id": "action-speaks-louder-than-words",
+      "title": "Action Speaks Louder Than Words",
+      "artists": "Wesley Valentine",
+      "year": "2019",
+      "date": "2019",
+      "label": "Crazy Noise Productions",
+      "cover": "",
+      "placeholder": "gold",
+      "placeholderSmall": "Wesley Valentine",
+      "placeholderTitle": "Action Speaks Louder Than Words",
+      "placeholderTag": "Crazy Noise Productions",
+      "coverAlt": "Action Speaks Louder Than Words cover",
+      "description": "Wesley Valentine, on Butter's tapes since Kill The DJ, steps out with a full-length of his own on Crazy Noise.",
+      "featuring": "",
+      "tracklist": [],
+      "credits": [
+        "Released 2019 on Crazy Noise Productions"
+      ],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "https://open.spotify.com/album/3Ou6V4Y71M6PSbL9ubZhcF",
+      "mixcloud": "",
+      "discogs": ""
+    }
+  ],
+
+  "mixtapes": [
+    {
+      "id": "detroit-demo",
+      "title": "Detroit Demo",
+      "artists": "DJ Butter",
+      "year": "2011",
+      "date": "2011",
+      "label": "Crazy Noise Productions",
+      "cover": "",
+      "placeholder": "gold",
+      "placeholderSmall": "the city's",
+      "placeholderTitle": "Detroit Demo",
+      "placeholderTag": "Crazy Noise Productions",
+      "coverAlt": "Detroit Demo cover",
+      "description": "A sampler of the city's underground, with Obie Trice, Mozzarati Vick and Wesley Valentine, plus skits from MC Serch and MC Lyte.",
+      "featuring": "Obie Trice, Mozzarati Vick, Tu-One, Wesley Valentine, NinaDaPimp, Essman, MC Serch, MC Lyte",
+      "tracklist": [],
+      "credits": [
+        "Crazy Noise Productions"
+      ],
+      "press": [
+        { "label": "RapReviews", "url": "https://www.rapreviews.com/?p=5040" }
+      ],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": ""
+    },
+    {
+      "id": "kill-the-dj",
+      "title": "Kill The DJ",
+      "artists": "DJ Butter",
+      "year": "2000",
+      "date": "August 29, 2000",
+      "label": "Crazy Noise Productions",
+      "cover": "images/covers/kill-the-dj.jpg",
+      "coverAlt": "Kill The DJ cover: a bloodied DJ Butter screaming in front of the turntables",
+      "description": "One of Detroit's first official DJ mixtapes, with D12, Proof and Eminem as the world was just finding out. Pressed by the thousands and sold hand to hand.",
+      "featuring": "D12, Proof, Eminem, Royce Da 5'9\", Bizarre, Bugz, Slum Village, Wesley Valentine, Paradime, Supa Emcee, Da Brigade, B-Boy R.E.G.",
+      "tracklist": [],
+      "credits": [
+        "Released August 29, 2000 on Crazy Noise Productions",
+        "The first Crazy Noise mixtape"
+      ],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": "https://www.discogs.com/release/961933-DJ-Butter-Kill-The-DJ"
+    },
+    {
+      "id": "shithappens",
+      "title": "S#!THAPPENS",
+      "artists": "DJ Butter",
+      "year": "2001",
+      "date": "2001",
+      "label": "Crazy Noise Productions",
+      "cover": "images/covers/shithappens.jpg",
+      "coverAlt": "S#!THAPPENS cover: DJ Butter in sunglasses chilling in a toilet bowl",
+      "description": "The follow-up, with exclusive tracks from Eminem & D-12, Royce Da 5'9\", Obie Trice and two dozen more of the city's best.",
+      "featuring": "Eminem & D-12, Royce Da 5'9\" & D-Elite, Obie Trice, Miz Korona, King Gordy, Bizarre & Kangol, Big Tigger, Wesley Valentine, Young Black Profezzionalz",
+      "tracklist": [],
+      "credits": [
+        "Released 2001 on Crazy Noise Productions",
+        "Cover designed by Berg"
+      ],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": "https://www.discogs.com/release/1021051-DJ-Butter-STHAPPENS"
+    },
+    {
+      "id": "big-trouble-in-little-detroit",
+      "title": "Big Trouble in Little Detroit",
+      "artists": "YBP (Young Black Profezzionalz)",
+      "year": "2003",
+      "date": "2003",
+      "label": "Crazy Noise Productions",
+      "cover": "",
+      "placeholder": "blood",
+      "placeholderTitle": "Big Trouble in Little Detroit",
+      "placeholderTag": "YBP · Young Black Profezzionalz",
+      "coverAlt": "Big Trouble in Little Detroit cover",
+      "description": "The Young Black Profezzionalz, who show up on S#!THAPPENS and hosted Butter's Get Rich Slangin' Mixtapes Or Die Tryin', get a full Crazy Noise tape of their own.",
+      "featuring": "",
+      "tracklist": [],
+      "credits": [
+        "Released 2003 on Crazy Noise Productions"
+      ],
+      "press": [],
+      "bandcamp": "",
+      "bandcampAlbumId": "",
+      "spotify": "",
+      "mixcloud": "",
+      "discogs": ""
+    }
+  ],
+
+  "vault": [
+    {
+      "id": "welcome-to-shitsville",
+      "title": "Welcome To Shitsville",
+      "artists": "DJ Butter",
+      "kind": "Soundtrack",
+      "cover": "images/covers/welcome-to-shitsville.jpg",
+      "coverAlt": "Welcome To Shitsville cover: DJ Butter in a Detroit cap under lightning",
+      "description": "The Original Film Soundtrack. Twenty-six tracks of posse cuts and local heat over Butter's beats.",
+      "link": { "label": "RapReviews", "url": "https://www.rapreviews.com/?p=5038" }
+    }
+  ]
+}

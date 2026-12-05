@@ -99,104 +99,21 @@
     <div class="wrap">
       <div class="head">
         <h2><span>Dig through</span>The Crates</h2>
-        <p>Albums, street mixtapes, wax, the magazine and the videos, <b>newest first</b>. Pick a format to <b>flip through one stack</b>.</p>
+        <p>The albums and street tapes that built <b>Crazy Noise Productions</b>. Tap a cover for <b>the player, tracklist and credits</b>.</p>
       </div>
 
-      <div class="filters" role="group" aria-label="Filter by format">
-        <button type="button" data-f="all" aria-pressed="true">All<sup>10</sup></button>
-        <button type="button" data-f="album" aria-pressed="false">Albums<sup>3</sup></button>
-        <button type="button" data-f="mixtape" aria-pressed="false">Mixtapes<sup>4</sup></button>
-        <button type="button" data-f="vinyl" aria-pressed="false">Vinyl<sup>1</sup></button>
-        <button type="button" data-f="magazine" aria-pressed="false">Magazines<sup>1</sup></button>
-        <button type="button" data-f="video" aria-pressed="false">Videos<sup>1</sup></button>
+      <div class="shelf-head"><h3>Albums</h3><span class="bill">5 releases</span></div>
+      <div class="shelf" id="shelf-albums" data-cols="5"></div>
+
+      <div class="shelf-head"><h3>Mixtapes</h3><span class="bill">4 tapes</span></div>
+      <div class="shelf" id="shelf-mixtapes" data-cols="4"></div>
+
+      <div class="vault">
+        <div class="shelf-head small"><h3>From the vault</h3></div>
+        <div id="shelf-vault"></div>
       </div>
 
-      <div class="crate" id="crate">
-        <article class="item" data-type="video">
-          <div class="cover cv vid" role="img" aria-label="Video placeholder for the Detroit is Different interview"><span class="mark">DJ BUTTER</span><div><div class="ttl"><small>Detroit is Different</small>The Interview</div><div class="play"></div></div><span class="tag">Nov 16 · 2021</span></div>
-          <div class="meta bill"><span class="type">Video</span><span>2021</span></div>
-          <h3>Curating the Detroit Hip-Hop Scene</h3>
-          <p class="by">With Khary Frazier</p>
-          <p class="note">J Dilla, Proof and coming up in Highland Park, filmed while he was home to produce a Boldy James show.</p>
-          <div class="links"><a href="https://detroitisdifferent.com/dj-butter-curating-the-detroit-hip-hop-scene/" target="_blank" rel="noopener">Watch</a></div>
-        </article>
-
-        <article class="item" data-type="album">
-          <div class="cover"><img src="images/covers/eat-or-get-ate.jpg" width="554" height="554" alt="Eat Or Get Ate album cover" loading="lazy"></div>
-          <div class="meta bill"><span class="type">Album</span><span>Feb 5, 2019</span></div>
-          <h3>Eat Or Get Ate</h3>
-          <p class="by">DJ Butter · 14 tracks</p>
-          <p class="note">Guilty Simpson, Boldy James, Kool Keith, Trick Trick, Ty Farris, Kokane, Nolan The Ninja, Part Time Cooks and more.</p>
-          <div class="links"><a href="https://djbutter313.bandcamp.com/album/dj-butter-eat-or-a-get-ate" target="_blank" rel="noopener">Bandcamp</a></div>
-        </article>
-
-        <article class="item" data-type="album">
-          <div class="cover cv" role="img" aria-label="Cover placeholder for The Art of Rock Climbing"><span class="mark">DJ BUTTER</span><div class="ttl"><small>presents</small>The Art of Rock Climbing</div><span class="tag">Boldy James · Mass Appeal</span></div>
-          <div class="meta bill"><span class="type">EP</span><span>2017</span></div>
-          <h3>DJ Butter Presents: The Art of Rock Climbing</h3>
-          <p class="by">Boldy James · Mass Appeal</p>
-          <p class="note">Seven tracks made over three years, produced by Crazy Noise Productions, with Kool G Rap and Kokane. Premiered on XXL.</p>
-          <div class="links"><a href="https://boldyjames.bandcamp.com/music" target="_blank" rel="noopener">Bandcamp</a><a href="https://www.xxlmag.com/boldy-james-the-art-of-rock-climbing-ep/" target="_blank" rel="noopener">XXL</a></div>
-        </article>
-
-        <article class="item" data-type="album">
-          <div class="cover"><img src="images/covers/a-piece-of-the-action.jpg" width="225" height="225" alt="A Piece of the Action cover: DJ Dez and DJ Butter over the Detroit skyline" loading="lazy"></div>
-          <div class="meta bill"><span class="type">Album</span><span>Apr 2014</span></div>
-          <h3>A Piece of the Action</h3>
-          <p class="by">DJ Dez &amp; DJ Butter</p>
-          <p class="note">Slum Village's DJ Dez and Butter pair Detroit artists with Kool G Rap, Kokane and Kurupt. Out on Crazy Noise.</p>
-          <div class="links"><a href="https://www.metrotimes.com/music-2/dj-dez-and-dj-butter-collab-for-groundbreaking-album-2267684/" target="_blank" rel="noopener">Metro Times</a></div>
-        </article>
-
-        <article class="item" data-type="vinyl">
-          <div class="cover cv empty" role="img" aria-label="Empty sleeve waiting for vinyl pressings"><span class="mark">DJ BUTTER</span><div class="ttl">Wax coming soon</div><span class="tag">Crazy Noise Productions</span></div>
-          <div class="meta bill"><span class="type">Vinyl</span><span>Next up</span></div>
-          <h3>Remixes, Vinyl &amp; Collector's Cassettes</h3>
-          <p class="by">Crazy Noise Productions</p>
-          <p class="note">Pressings and limited cassettes get their own sleeves here as they drop.</p>
-        </article>
-
-        <article class="item" data-type="mixtape">
-          <div class="cover"><img src="images/covers/welcome-to-shitsville.jpg" width="596" height="596" alt="Welcome To Shitsville cover: DJ Butter in a Detroit cap under lightning, gothic gold lettering" loading="lazy"></div>
-          <div class="meta bill"><span class="type">Soundtrack</span><span>Street</span></div>
-          <h3>Welcome To Shitsville</h3>
-          <p class="by">The Original Film Soundtrack</p>
-          <p class="note">Twenty-six tracks of posse cuts and local heat over Butter's beats. A front door to Detroit's underground.</p>
-          <div class="links"><a href="https://www.rapreviews.com/?p=5038" target="_blank" rel="noopener">RapReviews</a></div>
-        </article>
-
-        <article class="item" data-type="mixtape">
-          <div class="cover cv blood" role="img" aria-label="Cover placeholder for Good Dope Sells Itself"><span class="mark">DJ BUTTER</span><div class="ttl">Good Dope Sells Itself</div><span class="tag">w/ DJ King David · Pacewon</span></div>
-          <div class="meta bill"><span class="type">Mixtape</span><span>Street</span></div>
-          <h3>Good Dope Sells Itself</h3>
-          <p class="by">DJ Butter · DJ King David · Pacewon</p>
-          <p class="note">32 minutes, Detroit to Jersey.</p>
-        </article>
-
-        <article class="item" data-type="mixtape">
-          <div class="cover"><img src="images/covers/shithappens.jpg" width="600" height="600" alt="S#!THAPPENS cover: DJ Butter in sunglasses chilling in a toilet bowl, red-on-yellow DJ BUTTER box" loading="lazy"></div>
-          <div class="meta bill"><span class="type">Mixtape</span><span>2001</span></div>
-          <h3>S#!THAPPENS</h3>
-          <p class="by">Exclusive tracks · Designed by Berg</p>
-          <p class="note">Eminem &amp; D-12, Royce Da 5'9", Obie Trice, Miz Korona, King Gordy, Bizarre &amp; Kangol, Big Tigger and more.</p>
-        </article>
-
-        <article class="item" data-type="mixtape">
-          <div class="cover"><img src="images/covers/kill-the-dj.jpg" width="500" height="500" alt="Kill The DJ cover: a bloodied DJ Butter screaming in front of the turntables, red drip title" loading="lazy"></div>
-          <div class="meta bill"><span class="type">Mixtape</span><span>Aug 29, 2000</span></div>
-          <h3>Kill The DJ</h3>
-          <p class="by">The Original Mixtape Soundtrack</p>
-          <p class="note">D12, Proof, Royce The 5'9", Eminem, Bizarre, Slum Village and more. Pressed by the thousands and sold hand to hand.</p>
-        </article>
-
-        <article class="item" data-type="magazine">
-          <div class="cover cv" role="img" aria-label="Cover placeholder for Funkyfreshintheflesh magazine"><span class="mark">ISSUE #1</span><div class="ttl"><small>the underground mag</small>Funky Fresh In The Flesh</div><span class="tag">High school · Detroit</span></div>
-          <div class="meta bill"><span class="type">Magazine</span><span>The original</span></div>
-          <h3>Funkyfreshintheflesh</h3>
-          <p class="by">Founded by DJ Butter</p>
-          <p class="note">The underground high school magazine where the curating started. The name lives on in the podcast.</p>
-        </article>
-      </div>
+      <noscript><p class="note">Turn on JavaScript to browse the crates, or head to <a href="https://djbutter313.bandcamp.com/">DJ Butter on Bandcamp</a>.</p></noscript>
     </div>
   </section>
 
@@ -242,6 +159,7 @@
         <div class="show"><span class="dial bill"><i></i>Podcast · On now</span><h3>Funky Fresh in da Flesh</h3><p>The magazine's name, back as a podcast. Conversations with the artists who built Detroit hip-hop.</p></div>
         <div class="show"><span class="dial bill"><i></i>Resilient Radio · On now</span><h3>What Up Doe</h3><p>Butter's show on Resilient Radio Stream, named for the city's own greeting.</p></div>
         <div class="show past"><span class="dial bill"><i></i>Archive</span><h3>Welcome To Detroit &amp; Live From Detroit</h3><p>Past Saturday mixshows on StreetSeekers.com and the Ripped Radio Network.</p></div>
+        <div class="show past"><span class="dial bill"><i></i>Magazine · The original</span><h3>Funkyfreshintheflesh</h3><p>The underground high school magazine Butter founded, where the curating started. The podcast carries its name.</p></div>
       </div>
     </div>
   </section>
