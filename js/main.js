@@ -93,9 +93,8 @@
       '<button type="button" class="rel-cover" aria-expanded="false" aria-controls="' + pid + '" aria-label="Open liner notes for ' + esc(r.title) + '">' +
         coverHTML(r) + '<span class="peek" aria-hidden="true">Liner notes +</span></button>' +
       '<div class="rel-body">' +
-        '<div class="meta bill"><span class="type">' + (kind === "album" ? "Album" : "Mixtape") + "</span><span>" + esc(r.year) + "</span></div>" +
         "<h4>" + esc(r.title) + "</h4>" +
-        '<p class="by">' + esc(r.artists) + "</p>" +
+        '<p class="by">' + esc(r.artists) + '<span class="yr">' + esc(r.year) + "</span></p>" +
         '<p class="note">' + esc(r.description) + "</p>" +
         actionsHTML(r, kind) +
         '<button type="button" class="more" aria-expanded="false" aria-controls="' + pid + '">Liner notes +</button>' +
