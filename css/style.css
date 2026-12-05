@@ -104,7 +104,9 @@ section.block{padding-block:80px}
 .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:36px}
 .head h2{font:400 clamp(40px,6.4vw,76px)/.95 var(--f-mark);color:var(--gold);text-transform:uppercase}
 .head h2 span{display:block;font:clamp(26px,3.4vw,40px)/1 var(--f-goth);color:var(--bone);text-transform:none;margin-bottom:6px}
-.head p{max-width:46ch;color:var(--ash)}
+/* section intros: condensed poster type with gold highlights, matching the hero bio */
+.head p,.book .grid > div > p{font:400 clamp(19px,1.9vw,23px)/1.35 var(--f-bill);letter-spacing:.01em;color:var(--bone);max-width:40ch}
+.head p b,.book .grid > div > p b{font-weight:600;color:var(--gold)}
 
 /* ---------- crates ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
@@ -183,7 +185,7 @@ section.block{padding-block:80px}
 .book .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:start}
 .book h2{font:400 clamp(48px,8vw,96px)/.92 var(--f-mark);color:var(--gold);text-transform:uppercase}
 .book h2 span{display:block;font:clamp(28px,4vw,46px)/1 var(--f-drip);color:var(--blood);text-transform:none;margin-top:10px}
-.book .grid > div > p{margin-top:20px;max-width:40ch;color:var(--ash)}
+.book .grid > div > p{margin-top:20px}
 .card{border:2px solid var(--gold);padding:24px;display:grid;gap:18px;background:var(--storm)}
 .card .row{display:grid;gap:4px}
 .card .bill{color:var(--ash)}
