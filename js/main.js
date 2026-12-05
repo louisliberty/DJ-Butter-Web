@@ -78,6 +78,7 @@
     if (kind === "album") {
       a.push(r.bandcamp ? ext(r.bandcamp, "Listen / Buy", "btn-sm solid") : '<span class="soon">Coming soon to Bandcamp</span>');
       if (r.spotify) a.push(ext(r.spotify, "Stream", "btn-sm"));
+      if (r.discogs) a.push(ext(r.discogs, "Find a copy", "btn-sm"));
     } else {
       a.push(r.mixcloud ? ext(r.mixcloud, "Listen free", "btn-sm solid") : '<span class="soon">Mixcloud stream coming soon</span>');
       if (r.discogs) a.push(ext(r.discogs, "Find a copy", "btn-sm"));

@@ -154,9 +154,7 @@ window.RELEASES = {
       "spotify": "https://open.spotify.com/album/3Ou6V4Y71M6PSbL9ubZhcF",
       "mixcloud": "",
       "discogs": ""
-    }
-  ],
-  "mixtapes": [
+    },
     {
       "id": "detroit-demo",
       "title": "Detroit Demo",
@@ -251,7 +249,9 @@ window.RELEASES = {
       "spotify": "",
       "mixcloud": "",
       "discogs": ""
-    },
+    }
+  ],
+  "mixtapes": [
     {
       "id": "the-drive-on-shade-45",
       "title": "The Drive on Shade 45",
