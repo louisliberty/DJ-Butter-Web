@@ -1,6 +1,5 @@
 {
   "_howto": "Each release builds one card in The Crates. To add a player later, paste a link: 'bandcamp' (album page URL) plus 'bandcampAlbumId' (the number after album= in Bandcamp's embed code), 'spotify' (album URL), or 'mixcloud' (mix URL). Leave a field as \"\" if it doesn't exist yet. 'cover' is a path in images/covers/, or \"\" for a drawn placeholder.",
-
   "albums": [
     {
       "id": "a-piece-of-the-action",
@@ -20,7 +19,10 @@
         "Vinyl pressing: Crazy Noise CNP001"
       ],
       "press": [
-        { "label": "Metro Times", "url": "https://www.metrotimes.com/music-2/dj-dez-and-dj-butter-collab-for-groundbreaking-album-2267684/" }
+        {
+          "label": "Metro Times",
+          "url": "https://www.metrotimes.com/music-2/dj-dez-and-dj-butter-collab-for-groundbreaking-album-2267684/"
+        }
       ],
       "bandcamp": "",
       "bandcampAlbumId": "",
@@ -35,12 +37,8 @@
       "year": "2017",
       "date": "January 27, 2017",
       "label": "Mass Appeal",
-      "cover": "",
-      "placeholder": "gold",
-      "placeholderSmall": "presents",
-      "placeholderTitle": "The Art of Rock Climbing",
-      "placeholderTag": "Boldy James · Mass Appeal",
-      "coverAlt": "The Art of Rock Climbing cover",
+      "cover": "images/covers/the-art-of-rock-climbing.jpg",
+      "coverAlt": "The Art of Rock Climbing cover: Boldy James and DJ Butter scaling a Mount Rushmore of Detroit hip-hop legends",
       "description": "Seven tracks made on the spot over three years, with Boldy and Butter scaling a Mount Rushmore of Detroit legends on the cover.",
       "featuring": "Kool G Rap, Kokane, Peechie Green, Eddie Stubbles, Redi Rock, Tommy Gunz, Russell P. Conway",
       "tracklist": [
@@ -58,8 +56,14 @@
         "Produced by Crazy Noise Productions"
       ],
       "press": [
-        { "label": "XXL premiere", "url": "https://www.xxlmag.com/boldy-james-the-art-of-rock-climbing-ep/" },
-        { "label": "Metro Times review", "url": "https://www.metrotimes.com/music-2/record-review-boldy-james-the-art-of-rock-climbing-2483963/" }
+        {
+          "label": "XXL premiere",
+          "url": "https://www.xxlmag.com/boldy-james-the-art-of-rock-climbing-ep/"
+        },
+        {
+          "label": "Metro Times review",
+          "url": "https://www.metrotimes.com/music-2/record-review-boldy-james-the-art-of-rock-climbing-2483963/"
+        }
       ],
       "bandcamp": "",
       "bandcampAlbumId": "",
@@ -111,11 +115,8 @@
       "year": "2022",
       "date": "2022",
       "label": "Crazy Noise Productions",
-      "cover": "",
-      "placeholder": "blood",
-      "placeholderTitle": "Good Dope Sells Itself",
-      "placeholderTag": "w/ DJ King David · Pacewon",
-      "coverAlt": "Good Dope Sells Itself cover",
+      "cover": "images/covers/good-dope-sells-itself.jpg",
+      "coverAlt": "Good Dope Sells Itself cover: an illustrated sunset street scene with Pacewon in an Outsidaz T-shirt",
       "description": "Detroit meets Jersey: Butter and DJ King David build 32 minutes around Pacewon of the Outsidaz.",
       "featuring": "Pacewon, Young Zee, Bizarre, B-Boy R.E.G., 4-Ize, Clean, Davey Diggla",
       "tracklist": [],
@@ -136,12 +137,8 @@
       "year": "2019",
       "date": "2019",
       "label": "Crazy Noise Productions",
-      "cover": "",
-      "placeholder": "gold",
-      "placeholderSmall": "Wesley Valentine",
-      "placeholderTitle": "Action Speaks Louder Than Words",
-      "placeholderTag": "Crazy Noise Productions",
-      "coverAlt": "Action Speaks Louder Than Words cover",
+      "cover": "images/covers/action-speaks-louder-than-words.jpg",
+      "coverAlt": "Action Speaks Louder Than Words cover: Wesley Valentine on a Detroit street corner at 7 Mile",
       "description": "Wesley Valentine, on Butter's tapes since Kill The DJ, steps out with a full-length of his own on Crazy Noise.",
       "featuring": "",
       "tracklist": [],
@@ -156,7 +153,6 @@
       "discogs": ""
     }
   ],
-
   "mixtapes": [
     {
       "id": "detroit-demo",
@@ -178,7 +174,10 @@
         "Crazy Noise Productions"
       ],
       "press": [
-        { "label": "RapReviews", "url": "https://www.rapreviews.com/?p=5040" }
+        {
+          "label": "RapReviews",
+          "url": "https://www.rapreviews.com/?p=5040"
+        }
       ],
       "bandcamp": "",
       "bandcampAlbumId": "",
@@ -258,7 +257,6 @@
       "discogs": ""
     }
   ],
-
   "vault": [
     {
       "id": "welcome-to-shitsville",
@@ -268,7 +266,10 @@
       "cover": "images/covers/welcome-to-shitsville.jpg",
       "coverAlt": "Welcome To Shitsville cover: DJ Butter in a Detroit cap under lightning",
       "description": "The Original Film Soundtrack. Twenty-six tracks of posse cuts and local heat over Butter's beats.",
-      "link": { "label": "RapReviews", "url": "https://www.rapreviews.com/?p=5038" }
+      "link": {
+        "label": "RapReviews",
+        "url": "https://www.rapreviews.com/?p=5038"
+      }
     }
   ]
 }
