@@ -21,8 +21,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-html.smooth{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html.smooth{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--night);color:var(--bone);font:400 17px/1.6 var(--f-body)}
 body::after{ /* film grain */
   content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.09;

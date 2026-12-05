@@ -1,9 +1,22 @@
 (function () {
   "use strict";
 
-  // Smooth scrolling only after load, so a refresh never animates the page.
-  window.addEventListener("load", function () {
-    document.documentElement.classList.add("smooth");
+  // A refresh keeps the visitor exactly where they were: no smooth scrolling on the page itself,
+  // only when someone clicks a link to a section.
+  var reloaded = (function () {
+    try { var n = performance.getEntriesByType("navigation")[0]; return !!n && n.type === "reload"; }
+    catch (e) { return false; }
+  })();
+  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute("href").slice(1);
+    var el = id ? document.getElementById(id) : null;
+    if (!el) return;
+    e.preventDefault();
+    el.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    if (history.pushState) history.pushState(null, "", "#" + id);
   });
 
   // ---------- phone menu ----------
@@ -142,11 +155,9 @@
       if (!player.innerHTML) player.innerHTML = playerHTML(r);
       openCard = el;
       if (scroll) el.scrollIntoView({ block: "start" });
-      if (history.replaceState) history.replaceState(null, "", "#" + el.id);
     } else {
       player.innerHTML = ""; // stop any music that was playing
       if (openCard === el) openCard = null;
-      if (history.replaceState && location.hash === "#" + el.id) history.replaceState(null, "", location.pathname + location.search);
     }
   }
 
@@ -180,14 +191,14 @@
 
     // A link like /#kill-the-dj opens that release.
     var target = location.hash && document.getElementById(location.hash.slice(1));
-    if (target && target.classList.contains("rel")) setOpen(target, true, true);
+    // A shared link like /#kill-the-dj opens that card. On a refresh the page stays where the visitor was.
+    if (target && target.classList.contains("rel")) {
+      setOpen(target, true, !reloaded);
+      if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+    }
   }
 
-  fetch("data/releases.json")
-    .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
-    .then(render)
-    .catch(function () {
-      document.getElementById("shelf-albums").innerHTML =
-        '<p class="note">The crates didn\'t load. Refresh the page, or find the music on <a href="https://djbutter313.bandcamp.com/">Bandcamp</a>.</p>';
-    });
+  if (window.RELEASES) render(window.RELEASES);
+  else document.getElementById("shelf-albums").innerHTML =
+    '<p class="note">The crates didn\'t load. Refresh the page, or find the music on <a href="https://djbutter313.bandcamp.com/">Bandcamp</a>.</p>';
 })();

@@ -1,5 +1,8 @@
-{
-  "_howto": "Each release builds one card in The Crates. To add a player later, paste a link: 'bandcamp' (album page URL) plus 'bandcampAlbumId' (the number after album= in Bandcamp's embed code), 'spotify' (album URL), or 'mixcloud' (mix URL). Leave a field as \"\" if it doesn't exist yet. 'cover' is a path in images/covers/, or \"\" for a drawn placeholder.",
+/* The releases shown in The Crates. Edit the values below; keep the quotes and commas.
+   To add a player later, paste a link: "bandcamp" (album page URL) plus "bandcampAlbumId"
+   (the number after album= in Bandcamp's embed code), "spotify" (album URL), or "mixcloud"
+   (mix URL). Leave a field as "" if it doesn't exist yet. "cover" is a path in images/covers/. */
+window.RELEASES = {
   "albums": [
     {
       "id": "a-piece-of-the-action",
@@ -307,4 +310,4 @@
       }
     }
   ]
-}
+};
