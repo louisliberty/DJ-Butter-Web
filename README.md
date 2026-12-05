@@ -14,6 +14,7 @@ Plain HTML, CSS and JavaScript, hosted on GitHub Pages. No build step.
 | `data/releases.json` | **The 9 featured releases**: titles, years, descriptions, covers, tracklists, credits and links |
 | `images/covers/` | Album and mixtape cover art |
 | `images/share.jpg` | Picture shown when the link is shared in texts and social posts |
+| `favicon.ico`, `images/*icon*.png` | Crazy Noise Productions logo for browser tabs and phone home screens |
 | `404.html` | "This record skipped" page for broken links |
 | `robots.txt`, `sitemap.xml` | Help search engines find the site |
 
