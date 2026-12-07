@@ -213,13 +213,12 @@ window.RELEASES = {
       "date": "2001",
       "label": "Crazy Noise Productions",
       "cover": "images/covers/shithappens.jpg",
-      "coverAlt": "S#!THAPPENS cover: DJ Butter in sunglasses chilling in a toilet bowl",
+      "coverAlt": "S#!THAPPENS cover: the DJ BUTTER box in red and yellow over a gold-flecked close-up, with the list of featured artists down the right side",
       "description": "The follow-up, with exclusive tracks from Eminem & D-12, Royce Da 5'9\", Obie Trice and two dozen more of the city's best.",
       "featuring": "Eminem & D-12, Royce Da 5'9\" & D-Elite, Obie Trice, Miz Korona, King Gordy, Bizarre & Kangol, Big Tigger, Wesley Valentine, Young Black Profezzionalz",
       "tracklist": [],
       "credits": [
-        "Released 2001 on Crazy Noise Productions",
-        "Cover designed by Berg"
+        "Released 2001 on Crazy Noise Productions"
       ],
       "press": [],
       "bandcamp": "",
