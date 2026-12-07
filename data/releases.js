@@ -141,7 +141,7 @@ window.RELEASES = {
       "date": "2019",
       "label": "Crazy Noise Productions",
       "cover": "images/covers/action-speaks-louder-than-words.jpg",
-      "coverAlt": "Action Speaks Louder Than Words cover: Wesley Valentine on a Detroit street corner at 7 Mile",
+      "coverAlt": "Action Speaks Louder Than Words cover: Wesley Valentine at the corner of 7 Mile and Hubbell in Detroit, with his crew on the block",
       "description": "Wesley Valentine, on Butter's tapes since Kill The DJ, steps out with a full-length of his own on Crazy Noise.",
       "featuring": "",
       "tracklist": [],
