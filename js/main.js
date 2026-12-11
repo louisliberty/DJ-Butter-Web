@@ -62,6 +62,10 @@
     return '<a class="' + cls + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + label + "</a>";
   }
 
+  function hasPlayer(r) {
+    return !!(r.bandcampAlbumId || r.mixcloud || (r.spotify && /album\//.test(r.spotify)));
+  }
+
   function coverHTML(r) {
     if (r.cover) {
       return '<div class="cover"><img src="' + esc(r.cover) + '" alt="' + esc(r.coverAlt) + '" loading="lazy" width="600" height="600"></div>';
@@ -75,15 +79,23 @@
 
   function actionsHTML(r, kind) {
     var a = [];
+    if (hasPlayer(r)) a.push('<button type="button" class="btn-sm solid play" aria-controls="p-' + esc(r.id) + '">▶ Play</button>');
     if (kind === "album") {
-      a.push(r.bandcamp ? ext(r.bandcamp, "Listen / Buy", "btn-sm solid") : '<span class="soon">Coming soon to Bandcamp</span>');
-      if (r.spotify) a.push(ext(r.spotify, "Stream", "btn-sm"));
-      if (r.discogs) a.push(ext(r.discogs, "Find a copy", "btn-sm"));
-    } else {
-      a.push(r.mixcloud ? ext(r.mixcloud, "Listen free", "btn-sm solid") : '<span class="soon">Mixcloud stream coming soon</span>');
-      if (r.discogs) a.push(ext(r.discogs, "Find a copy", "btn-sm"));
+      a.push(r.bandcamp ? ext(r.bandcamp, "Buy", "btn-sm") : '<span class="soon">Coming soon to Bandcamp</span>');
+    } else if (!r.mixcloud) {
+      a.push('<span class="soon">Mixcloud stream coming soon</span>');
     }
+    if (r.discogs) a.push(ext(r.discogs, "Find a copy", "btn-sm"));
     return '<div class="acts">' + a.join("") + "</div>";
+  }
+
+  // under the player: the ways to buy or listen elsewhere
+  function buyHTML(r) {
+    var a = [];
+    if (r.bandcamp) a.push(ext(r.bandcamp, "Buy on Bandcamp", "btn-sm solid"));
+    if (r.spotify) a.push(ext(r.spotify, "Listen on Spotify ↗", "btn-sm"));
+    if (r.mixcloud) a.push(ext(r.mixcloud, "Open on Mixcloud ↗", "btn-sm"));
+    return a.length ? '<div class="buy">' + a.join("") + "</div>" : "";
   }
 
   function notesHTML(r) {
@@ -104,17 +116,18 @@
   function card(r, kind) {
     var pid = "p-" + r.id;
     return '<article class="rel" id="' + esc(r.id) + '" data-kind="' + kind + '">' +
-      '<button type="button" class="rel-cover" aria-expanded="false" aria-controls="' + pid + '" aria-label="Open liner notes for ' + esc(r.title) + '">' +
-        coverHTML(r) + '<span class="peek" aria-hidden="true">Liner notes +</span></button>' +
+      '<button type="button" class="rel-cover" aria-expanded="false" aria-controls="' + pid + '" aria-label="' + (hasPlayer(r) ? "Play " : "Open details for ") + esc(r.title) + '">' +
+        coverHTML(r) + (hasPlayer(r) ? '<span class="play-badge" aria-hidden="true"></span>' : "") +
+        '<span class="peek" aria-hidden="true">' + (hasPlayer(r) ? "Play" : "Tracklist & credits") + "</span></button>" +
       '<div class="rel-body">' +
         "<h4>" + esc(r.title) + "</h4>" +
         '<p class="by">' + esc(r.artists) + '<span class="yr">' + esc(r.year) + "</span></p>" +
         '<p class="note">' + esc(r.description) + "</p>" +
         actionsHTML(r, kind) +
-        '<button type="button" class="more" aria-expanded="false" aria-controls="' + pid + '">Liner notes +</button>' +
+        '<button type="button" class="more" aria-expanded="false" aria-controls="' + pid + '">Tracklist &amp; credits +</button>' +
       "</div>" +
       '<div class="panel" id="' + pid + '" hidden>' +
-        '<div class="player"></div>' +
+        '<div class="listen"><div class="player"></div>' + buyHTML(r) + "</div>" +
         '<div class="notes">' + notesHTML(r) + '<button type="button" class="close">Close</button></div>' +
       "</div></article>";
   }
@@ -150,7 +163,7 @@
     el.classList.toggle("open", open);
     panel.hidden = !open;
     el.querySelectorAll("[aria-controls]").forEach(function (b) { b.setAttribute("aria-expanded", open); });
-    el.querySelector(".more").textContent = open ? "Close liner notes" : "Liner notes +";
+    el.querySelector(".more").textContent = open ? "Close" : "Tracklist & credits +";
     var player = el.querySelector(".player");
     if (open) {
       if (!player.innerHTML) player.innerHTML = playerHTML(r);
@@ -183,10 +196,11 @@
 
     var crates = document.getElementById("crates");
     crates.addEventListener("click", function (e) {
-      var b = e.target.closest(".rel-cover, .more, .close");
+      var b = e.target.closest(".rel-cover, .more, .close, .play");
       if (!b) return;
       var el = b.closest(".rel");
       if (b.classList.contains("close")) { setOpen(el, false); el.querySelector(".rel-cover").focus(); }
+      else if (b.classList.contains("play") && el.classList.contains("open")) el.querySelector(".player").scrollIntoView({ block: "center" });
       else toggle(el);
     });
 
